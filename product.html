@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>صفحه محصول</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header class="header">
+
+    <div class="topbar">
+
+      <div class="logo">
+        MEGASHOP
+      </div>
+
+      <div class="search-box">
+        <input type="text" placeholder="جستجو در محصولات...">
+      </div>
+
+      <div class="header-actions">
+
+        <button class="login-btn">
+          ورود
+        </button>
+
+        <div class="cart">
+          🛒
+        </div>
+
+      </div>
+
+    </div>
+
+  </header>
+
+  <!-- PRODUCT -->
+
+  <section class="product-page">
+
+    <div class="product-gallery">
+
+      <img id="mainImage"
+        src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9">
+
+      <div class="thumbs">
+
+        <img onclick="changeImage(this)"
+          src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9">
+
+        <img onclick="changeImage(this)"
+          src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+
+        <img onclick="changeImage(this)"
+          src="https://images.unsplash.com/photo-1517336714739-489689fd1ca8">
+
+      </div>
+
+    </div>
+
+    <!-- INFO -->
+
+    <div class="product-info">
+
+      <h1>
+        iPhone 15 Pro Max
+      </h1>
+
+      <div class="rating">
+        ⭐⭐⭐⭐⭐
+        <span>
+          (125 نظر)
+        </span>
+      </div>
+
+      <p class="description">
+
+        جدیدترین آیفون اپل با دوربین حرفه‌ای،
+        پردازنده فوق سریع و طراحی تیتانیومی.
+
+      </p>
+
+      <div class="features">
+
+        <div class="feature">
+          ✔ حافظه 256 گیگ
+        </div>
+
+        <div class="feature">
+          ✔ دوربین 48MP
+        </div>
+
+        <div class="feature">
+          ✔ نمایشگر Super Retina
+        </div>
+
+      </div>
+
+      <div class="price-box">
+
+        <div class="old-price">
+          95,000,000
+        </div>
+
+        <div class="new-price">
+          89,000,000 تومان
+        </div>
+
+      </div>
+
+      <button class="buy-btn">
+        افزودن به سبد خرید
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- TABS -->
+
+  <section class="tabs-section">
+
+    <div class="tabs">
+
+      <button class="tab active" onclick="openTab('desc')">
+        توضیحات
+      </button>
+
+      <button class="tab" onclick="openTab('specs')">
+        مشخصات
+      </button>
+
+      <button class="tab" onclick="openTab('comments')">
+        نظرات
+      </button>
+
+    </div>
+
+    <!-- CONTENT -->
+
+    <div class="tab-content active" id="desc">
+
+      <p>
+        آیفون 15 پرو مکس یکی از قدرتمندترین گوشی‌های بازار است
+        که با طراحی تیتانیومی و دوربین حرفه‌ای عرضه شده.
+      </p>
+
+    </div>
+
+    <div class="tab-content" id="specs">
+
+      <ul>
+
+        <li>پردازنده A17 Pro</li>
+        <li>نمایشگر 6.7 اینچ</li>
+        <li>حافظه 256GB</li>
+        <li>دوربین 48MP</li>
+
+      </ul>
+
+    </div>
+
+    <div class="tab-content" id="comments">
+
+      <div class="comment">
+
+        <h4>علی</h4>
+
+        <p>
+          کیفیت فوق‌العاده و دوربین بسیار حرفه‌ای.
+        </p>
+
+      </div>
+
+      <div class="comment">
+
+        <h4>محمد</h4>
+
+        <p>
+          بهترین گوشی که داشتم.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
